@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hance | Personal Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Geist+Pixel:ELSH@0..100&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="terminal">
+        [hance@myhost ~]$ <span class="cursor"></span>
+    </div>
+
+    <div class="system-info">
+        <span class="online-dot"></span>
+        <span>Online</span>
+        <span class="separator">|</span>
+        <span id="date"></span>
+    </div>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="logo">H</div>
+
+        <div class="sidebar-line"></div>
+
+        <nav>
+            <a href="#home" class="active"><span>&gt;</span> home</a>
+            <a href="#about"><span>&gt;</span> about</a>
+            <a href="#projects"><span>&gt;</span> projects</a>
+            <a href="#contact"><span>&gt;</span> contact</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Hance Meil<br>
+            v1.0.0<br>
+            <span>---</span>
+        </div>
+
+    </aside>
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-background"></div>
+
+            <div class="hero-content">
+
+                <p class="greeting">&gt; welcome to my place.</p>
+
+                <h1>I'm <span>Hance.</span></h1>
+
+                <h2> Developer. Music Enthusiast. LTN.</h2>
+
+                <div class="small-line"></div>
+
+                <p class="description">
+                    This is my personal space on the internet.<br>
+                    Here you'll find more about me, my projects,<br>
+                    and what I'm working on.
+                </p>
+
+                <a href="#about" class="button">explore →</a>
+
+            </div>
+
+        </section>
+
+        <section class="cards">
+
+            <div id="about" class="card">
+
+                <h3>[ about_me ]</h3>
+
+                <p class="card-description">
+                    <span>&gt;</span>
+                    I'm just a regular student, developer, and someone
+                    who enjoys technology, games, and music.
+                    I'm always trying to improve and learn
+                    new things.
+                </p>
+
+                <div class="card-line"></div>
+
+                <p class="interests">
+                    Interests:<br>
+                    Coding / Gaming / Music
+                </p>
+
+            </div>
+
+            <div id="projects" class="card">
+
+                <h3>[ projects ]</h3>
+
+                <p class="card-description">
+                    <span>&gt;</span>
+                    No major projects yet.
+                </p>
+
+                <p class="coming-soon">Stay tuned...</p>
+
+            </div>
+
+            <div id="contact" class="card">
+
+                <h3>[ contact ]</h3>
+
+                <p class="card-description">
+                    <span>&gt;</span>
+                    Reach me through:
+                </p>
+
+                <div class="contact-list">
+
+                    <p>
+                        <span class="contact-icon">●</span>
+                        Discord : happy_quan
+                    </p>
+
+                    <p>
+                        <span class="contact-icon">◎</span>
+                        Instagram :
+                        <a href="https://www.instagram.com/quanmal6/" target="_blank">quanmal6</a>
+                    </p>
+
+                    <p>
+                        <span class="contact-icon">♪</span>
+                        TikTok :
+                        <a href="https://www.tiktok.com/@quandmal" target="_blank">quandmal</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <div>
+                <span class="footer-cursor"></span>
+                [1] home
+            </div>
+
+            <p>Think. Code. Repeat.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script>
+    const date = new Date();
+
+    document.getElementById("date").textContent =
+        date.toLocaleDateString("en-US", {
+            month: "short",
+            day: "2-digit",
+            year: "numeric"
+        });
+</script>
+
+</body>
+</html>
